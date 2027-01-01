@@ -1,13 +1,16 @@
-### Hi, I'm Hadi
+### Hadi Farhat
 
-Building tools for AI engineering.
+I'm a solution architect in Paris. I help digital native companies turn data and AI into business results.
 
-#### Current project
+**What I study:** what companies say about AI, and what they can show for it.
 
-**[promptdiff](https://github.com/HadiFrt20/promptdiff)** — ESLint + git diff for LLM prompts. Semantic diff, lint, score, auto-fix, A/B test, and Claude Code hook for `.prompt` files.
+- [38 of the CAC 40 say they use AI. 9 report a measured result.](https://hadifarhat.com/studies/ai-in-cac-40-annual-reports/)
+- [54 of 55 digital natives talk about AI. 7 show a result.](https://hadifarhat.com/studies/ai-results-in-annual-reports/)
 
-```bash
-npm install -g promptdiff
-```
+**Questions I get asked**
 
-16 commands · 217 tests · 3 dependencies · no LLM needed
+- [Where should we invest in AI first?](https://hadifarhat.com/questions/where-to-invest-in-ai-first/)
+- [Why is our AI pilot stuck?](https://hadifarhat.com/questions/why-ai-pilots-get-stuck/)
+- [Will AI kill our SaaS product?](https://hadifarhat.com/questions/will-ai-kill-saas/)
+
+More at [hadifarhat.com](https://hadifarhat.com/) and on [LinkedIn](https://www.linkedin.com/in/hadifarhat/). The code here is side projects. Views are my own, not those of Databricks.
